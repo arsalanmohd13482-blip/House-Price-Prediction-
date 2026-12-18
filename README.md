@@ -205,25 +205,24 @@ prediction error.
 
 ## 📷 Results and Visualizations
 
-Add actual notebook-generated screenshots in this section.
 
 ### 1. Correlation Analysis
-![Correlation Analysis](images/correlation_analysis.png)
+![Correlation Analysis](https://github.com/arsalanmohd13482-blip/House-Price-Prediction-/blob/f4340862ac802d2f67530f7c8d8bf6f35a2e74ca/Correlation_heatmap.png)
 
 ### 2. Simple Linear Regression
-![Simple Linear Regression](images/simple_linear_regression.png)
+![Simple Linear Regression](https://github.com/arsalanmohd13482-blip/House-Price-Prediction-/blob/f4340862ac802d2f67530f7c8d8bf6f35a2e74ca/Simple_regression_line.png)
 
 ### 3. Multiple vs Polynomial Regression
-![Regression Comparison](images/regression_comparison.png)
+![Regression Comparison](https://github.com/arsalanmohd13482-blip/House-Price-Prediction-/blob/f4340862ac802d2f67530f7c8d8bf6f35a2e74ca/Linear_vs_polynomial_area_only.png)
 
 ### 4. Gradient Descent Convergence
-![Gradient Descent](images/gradient_descent.png)
+[Gradient Descent]((https://github.com/arsalanmohd13482-blip/House-Price-Prediction-/blob/f4340862ac802d2f67530f7c8d8bf6f35a2e74ca/Gradient_descent.png))
 
 ### 5. Bias-Variance Trade-Off
 [Bias Variance](https://github.com/arsalanmohd13482-blip/House-Price-Prediction-/blob/f4340862ac802d2f67530f7c8d8bf6f35a2e74ca/Bias_variance.png)
 
 ### 6. Final Model Comparison
-![Final Model Comparison](images/final_model_comparison.png)
+[Final Model Comparison]((https://github.com/arsalanmohd13482-blip/House-Price-Prediction-/blob/f4340862ac802d2f67530f7c8d8bf6f35a2e74ca/Final_comparison.png))
 
 > Replace these paths with your actual saved notebook plots.
 
