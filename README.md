@@ -220,7 +220,7 @@ Add actual notebook-generated screenshots in this section.
 ![Gradient Descent](images/gradient_descent.png)
 
 ### 5. Bias-Variance Trade-Off
-![Bias Variance](images/bias_variance.png)
+[Bias Variance](https://github.com/arsalanmohd13482-blip/House-Price-Prediction-/blob/f4340862ac802d2f67530f7c8d8bf6f35a2e74ca/Bias_variance.png)
 
 ### 6. Final Model Comparison
 ![Final Model Comparison](images/final_model_comparison.png)
